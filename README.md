@@ -17,7 +17,7 @@ Code is written with AI under my direction.
 | # | Repo | One line |
 |---|---|---|
 | 1 | [AI-Starter-Kit](https://github.com/mundaneb3at/ai-starter-kit) | **Kits Hub + Agent Harness:** one-script Windows workspace for AI coding tools |
-| 2 | learning-harness-public | Predict first, then check blind; includes the [sim-maker-kit](https://github.com/mundaneb3at/sim-maker-kit) simulators |
+| 2 | learning-harness-public | Predict first, then check blind; pairs with the [sim-maker-kit](https://github.com/mundaneb3at/sim-maker-kit) simulators (separate repo) |
 | 3 | [session-backbone](https://github.com/mundaneb3at/session-backbone) | Stdlib CLI tools: export integrity, transcript conversion, thread ledger |
 | 4 | [brain-index](https://github.com/mundaneb3at/brain-index) | Local word index: one remembered term back to the source note |
 | 5 | [coach-cue-engine](https://github.com/mundaneb3at/coach-cue-engine) | Reminder engine that claims each cue by stable ID, so retries never duplicate |
@@ -31,14 +31,13 @@ Tools that sit around an agent run. They keep their own repos and URLs, and are 
 - [ai-courier](https://github.com/mundaneb3at/ai-courier): gate that checks every manifest and SHA-256 digest before an agent hand-off lands.
 - [codex-token-tracker](https://github.com/mundaneb3at/codex-token-tracker): terminal report of quota use per model, totals reconciled.
 - panel-kit (switchboard): dependency-free PowerShell status board built from a markdown table.
-- ntfy-signal-bridge: quiet phone alerts for milestones only.
 
 ## learning-harness-public
 
-Predict first, then check: blind answer checks plus offline STEM simulators.
+Predict first, then check: blind answer checks, paired with offline STEM simulators.
 
 - Blind checker (`blind_check`): answer keys stored as salted SHA-256 only
-- Simulators: [sim-maker-kit](https://github.com/mundaneb3at/sim-maker-kit), one HTML file each
+- Simulators (separate repo): [sim-maker-kit](https://github.com/mundaneb3at/sim-maker-kit), one HTML file each
 - Research method: [Deep Research Protocol Lite](https://github.com/mundaneb3at/ai-starter-kit/blob/master/docs/DEEP-RESEARCH-PROTOCOL-LITE.md)
 - Study skills (`tutor`, `quiz-me`) and the full map: [ai-starter-kit Kits Hub](https://github.com/mundaneb3at/ai-starter-kit/blob/master/docs/KITS-HUB.md)
 
